@@ -1,0 +1,25 @@
+Potts local fields in Lean 4
+Xiapeng Huang, 2026
+
+This distribution includes material adapted from the Apache-2.0 Lean
+project accompanying Xiapeng Huang, Bipartite double covers and fixed
+targets in extremal graph homomorphism counts, version 2,
+https://doi.org/10.5281/zenodo.25517675.
+
+The modules DoubleCovers.Defs, DoubleCovers.Basic and
+DoubleCovers.PottsLocalFields were excerpted and modified. Changes
+include the PottsFields namespace, a separate model and statement
+interface, the joint triangle-free induction, generalization of the
+regular and spectral lemmas, and strict local estimates in the
+stability modules. The earlier build and audit scripts informed verify.py.
+This distribution includes the required source code from that project.
+
+We used OpenAI GPT-6.3 Astra (via Codex) for the present formalization.
+We adapted the proof of the inequality in Theorem 1.1 from the earlier
+project cited above, where we used Google Gemini Helium (via Antigravity)
+to develop that proof. For an independent check, we used Anthropic
+Claude Opus 5.6 (via Claude Code) to rebuild the present project from a
+clean copy and compare the definitions and statements with the paper.
+
+Lean and Mathlib are separate projects with their own licenses.
+
